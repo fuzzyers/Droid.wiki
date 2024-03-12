@@ -5,3 +5,5 @@ Here I will detail my goals with each successive iteration as well as what I end
 ## Iteration 1
 
 The first build will be an upgraded Redbot running basic computer vision on a Raspberry Pi
+
+This will be good for giving me a baseline on the capabilities of the raspberry pi when trying to control a small robot and calculating with computer vision to avoid obstacles at once
