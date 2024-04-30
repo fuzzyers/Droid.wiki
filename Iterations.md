@@ -11,3 +11,4 @@ This will be good for giving me a baseline on the capabilities of the raspberry 
 We will be going into using an astromech model that will be printed.
 
 - Head will turn with the use of a servo motor
+- will have brushless motors powering its feet
