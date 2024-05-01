@@ -1,1 +1,1 @@
-Servo motor not consistently turning figure out why so it can be bolted in
+Servo motor not consistently turning figure out why so it can be bolted in.
