@@ -2,6 +2,7 @@
 
 ## Robot OS
 
+The use of Robot OS (ROS) is incompatible with the standard raspberry pi OS so I have made the choice to swap to ubuntu server 24.04 this will allow me to use ROS it will also allow my pi to have extra processing power which will be crucial for the image detection software 
 ## Computer Vision
 
 ### Collision Avoidance
