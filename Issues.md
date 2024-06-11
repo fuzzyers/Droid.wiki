@@ -11,8 +11,6 @@ This was a combination of code and insufficient power being received.
 This is it after I was able to boost its power now working
 https://github.com/fuzzyers/Droid/assets/104363831/d6b70eef-5456-42e3-9170-4d439555bee4
 
-
-
 Both Motors now turning when power is applied.
 https://github.com/fuzzyers/Droid/assets/104363831/f34002e0-b542-4631-a7b5-bd8b81c2c11f
 This video shows aswell as it can that both motors are now working 
