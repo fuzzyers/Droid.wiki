@@ -41,12 +41,12 @@ I have upgraded my servo motor to a bigger one that will able to handle the incr
 - SevoMotor will be running at 6-8 volts
 - Arduino which is recommended to be run between 6-12 Volts
 - Raspberry Pi which will be running at 5 volts
-### TBD
-I still have parts that are not locked down yet
 - Brushless motors for driving the legs x2
 
 In terms of how I will achieve my power requirements, I could use a power tool battery such as a Ryobi 18 volt
 the advantages here would allow me to use up to 18v as well as it will be easily removed and charged its a common product that I already have access to minimizing cost all I would need is a [Ryobi Battery Adapter](https://www.temu.com/ul/kuiper/un9.html?subj=goods-un&_bg_fs=1&_p_jump_id=894&_x_vst_scene=adg&goods_id=601099526745917&sku_id=17592261555283&adg_ctx=a-a30cd795~c-89ac14db~f-0745d69b&_x_ads_sub_channel=shopping&_p_rfs=1&_x_ns_prz_type=3&_x_ns_sku_id=17592261555283&mrk_rec=1&_x_ads_channel=google&_x_gmc_account=710697488&_x_login_type=Google&_x_ads_account=3835417315&_x_ads_set=19907127796&_x_ads_id=150356926729&_x_ads_creative_id=652772313520&_x_ns_source=g&_x_ns_gclid=CjwKCAjw57exBhAsEiwAaIxaZqRVkVbKY2eH5wYv4EMciMe4falwl0hRdtaiYxYXPWXJSZ9cjZ0QyhoCP3wQAvD_BwE&_x_ns_placement=&_x_ns_match_type=&_x_ns_ad_position=&_x_ns_product_id=17592261555283&_x_ns_target=&_x_ns_devicemodel=&_x_ns_wbraid=Cj8KCQjwxLKxBhDfARIuAM7nQVbAIf2rQErmJKsAJ1eSeSnHJuBojFuv0T6u_SBnwRyIKV0YXZFvtT0SWhoC6CE&_x_ns_gbraid=0AAAAAo4mICGbVmQqdPQcE088oAV2YiJi4&_x_ns_targetid=pla-2141531469527&gad_source=1&gclid=CjwKCAjw57exBhAsEiwAaIxaZqRVkVbKY2eH5wYv4EMciMe4falwl0hRdtaiYxYXPWXJSZ9cjZ0QyhoCP3wQAvD_BwE&is_back=1)
+
+I have decided to go corded due to time constraints caused by issues with faulty parts pushing me back If I have time I will use a battery pack with double A's. The only issue with this is that it will die really quickly but it will be easy to work with and double A's are easy to aquire.
 
 ## Out of Scope.
 
