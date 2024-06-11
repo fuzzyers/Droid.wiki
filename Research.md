@@ -11,6 +11,8 @@ I am using the barebones version of ros 2
 This choice was made over the full version for a couple of reasons the big one being all the 3D elements are not available to me anyway as I am running a headless operating system.
 But also having the barebones version means I can remove much of the bloat and just add packages I need to allow it to run as quickly and efficiently as possible.
 
+Fun Fact It took me 3 hours from Raspberry Pi Setup too getting Ros Installed and setup
+
 ## Computer Vision
 
 ### Collision Avoidance
