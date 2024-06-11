@@ -12,3 +12,17 @@ We will be going into using an astromech model that will be printed.
 
 - Head will turn with the use of a servo motor
 - will have brushless motors powering its feet
+
+I have decided to use small Dc Motors due to the lightweight nature of the robot it also means they are cheaper and put less concern on me using higher grade materials or complex designs for 3D printing to mount them on.
+
+I have Choosen to use an Arduino Motor Shield Rev3 because it supports the addition of 2 Motors aswell as being mounted onto a shield allows it too keep the wiring tidy. Altho I will still need at least one more Control Board for the Arduino Servo Motor.
+
+### Ardunio Motor Shield rev3
+Pros
+- Availbility is Good
+- Offical Ardunio Product
+- Well Documented
+- Also newer
+
+Cons
+- It is a bit more expensive than other products
