@@ -3,6 +3,8 @@ Servo motor not consistently turning figure out why so it can be bolted in.
 DC Motors not receiving sufficient power when connected through the Arduino motor shield.
 - Need to check with a multimeter to see how much power is going through
 
+This was a combination of code and insufficient power being received
+
 Raspberry Pi Died
 - Replaced it.
 
