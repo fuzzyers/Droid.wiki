@@ -2,7 +2,15 @@
 
 ## Robot OS
 
-The use of Robot OS (ROS) is incompatible with the standard raspberry pi OS so I have made the choice to swap to ubuntu server 24.04 this will allow me to use ROS it will also allow my pi to have extra processing power which will be crucial for the image detection software 
+The use of Robot OS (ROS) is incompatible with the standard raspberry pi OS so I have made the choice to swap to ubuntu server 24.04 this will allow me to use ROS it will also allow my pi to have extra processing power which will be crucial for the image detection software.
+
+- Issues will not install turns out ros only supports up to ubuntu server 20.04.
+The fix was using ros 2 which supports ubuntu server 22.04 and up
+
+I am using the barebones version of ros 2
+This choice was made over the full version for a couple of reasons the big one being all the 3D elements are not available to me anyway as I am running a headless operating system.
+But also having the barebones version means I can remove much of the bloat and just add packages I need to allow it to run as quickly and efficiently as possible.
+
 ## Computer Vision
 
 ### Collision Avoidance
