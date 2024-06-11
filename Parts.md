@@ -1,8 +1,9 @@
 ## Head
-- [ ] Sevo or Stepper Head Turning
-- [ ] Raspberry Pi Brain
-- [ ] Pi Camera
+- [x] Sevo or Stepper Head Turning
+- [x] Raspberry Pi Brain
+- [x] WebCam Camera
 
 ## Body
-- [ ] Power Supply
-- [ ]
+- [ ] Power Supply 
+- [x] Arduino
+- [x] Arduino Motor Shield
