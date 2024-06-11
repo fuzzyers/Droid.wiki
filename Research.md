@@ -25,16 +25,15 @@ DepthMapping allows me to take any image and workout what is close and what is f
 #### Object Detection
 Object detection is easy with a pre-trained model but is limited by what it is trained by meaning in unknown scenarios it could cause issues that may lead to failure.
 
+### Both
+
+I have the option of running both but this may lead to significant performance issues especially with the given hardware I am using.
+
 ### Facial Recognition
 The facial recognition can be set to multiple people or just one in this case we will then be able to use the returned result of a recognized person to tell the robot to go to them. You could also have it make particular noises when it see someone such as friendly or menacing noises depending on the person.
 
 ![image](https://github.com/fuzzyers/Droid/assets/104363831/698d47b2-4ce4-48b9-a0d3-ee3c3413e0da)
 ![image](https://github.com/fuzzyers/Droid/assets/104363831/9815cc98-679a-4014-8978-b964d3461619)
-
-
-### Both
-
-I have the option of running both but this may lead to significant performance issues especially with the given hardware I am using.
 
 ## Power
 I have upgraded my servo motor to a bigger one that will able to handle the increased demands on it but with this change, we will be requiring greater yield in power
