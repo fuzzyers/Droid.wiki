@@ -30,6 +30,46 @@ Object detection is easy with a pre-trained model but is limited by what it is t
 I have the option of running both but this may lead to significant performance issues especially with the given hardware I am using.
 
 ### Facial Recognition
+The initial idea I had was using tensorflow to train images of myself to practise this I was using nmist pre trained images which was too be swapped out with my face but after more research I came across dlib and face_recognition library which was built on dlib and allowed for an easier use with a reliable outcome.
+
+```
+import tensorflow as tf
+
+import numpy as np
+import matplotlib.pyplot as plt
+
+fashion_mnist = tf.keras.datasets.fashion_mnist
+
+(train_images, train_labels), (test_images, test_labels) = fashion_mnist.load_data()
+
+class_names = ['T-shirt/top', 'Trouser', 'Pullover', 'Dress', 'Coat',
+               'Sandal', 'Shirt', 'Sneaker', 'Bag', 'Ankle boot']
+
+print(train_images.shape)
+
+model = tf.keras.Sequential([
+    tf.keras.layers.Flatten(input_shape=(28, 28)),
+    tf.keras.layers.Dense(128, activation='relu'),
+    tf.keras.layers.Dense(10)
+])
+
+model.compile(optimizer='adam',
+              loss=tf.keras.losses.SparseCategoricalCrossentropy(from_logits=True),
+              metrics=['accuracy'])
+
+model.fit(train_images, train_labels, epochs=10)
+
+test_loss, test_acc = model.evaluate(test_images,  test_labels, verbose=2)
+
+print('\nTest accuracy:', test_acc)
+
+probability_model = tf.keras.Sequential([model, 
+                                         tf.keras.layers.Softmax()])
+
+predictions = probability_model.predict(test_images)
+```
+
+
 The facial recognition can be set to multiple people or just one in this case we will then be able to use the returned result of a recognized person to tell the robot to go to them. You could also have it make particular noises when it see someone such as friendly or menacing noises depending on the person.
 
 ![image](https://github.com/fuzzyers/Droid/assets/104363831/698d47b2-4ce4-48b9-a0d3-ee3c3413e0da)
