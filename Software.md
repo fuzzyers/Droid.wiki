@@ -16,6 +16,11 @@ When in pet mode it will move towards the person as long as they are in line of 
 When the person leaves there line of sight they will do a 360 degree turn and check if they can find the person
 if they cannot refind the person they will then return to just ambling around trying not to hit anything
 
+## Depth Mapping
+
+I have written an depth mapping script that will be used in determining if the robot is going to hit a wall or a person.
+This would make the robot safer to the world around it as its less likely to be running into people. It allows it to be more dynamic than object detection which was the original idea as it doesn't have to know what each individual item is or be able to recognize there's something there to then avoid it as it is not limited to its training knowledge.
+
 ## Control Software
 
 The controller will interpret the data it receives from the computer vision scripts (facial recognition, depth mapping and object detection)
