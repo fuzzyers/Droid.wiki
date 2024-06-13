@@ -74,6 +74,7 @@ The facial recognition can be set to multiple people or just one in this case we
 
 ![image](https://github.com/fuzzyers/Droid/assets/104363831/698d47b2-4ce4-48b9-a0d3-ee3c3413e0da)
 ![image](https://github.com/fuzzyers/Droid/assets/104363831/9815cc98-679a-4014-8978-b964d3461619)
+![image](https://github.com/fuzzyers/Droid/assets/104363831/78a9a7a2-16ac-4695-9dee-e0a8cf1f5f1e)
 
 ## Power
 I have upgraded my servo motor to a bigger one that will able to handle the increased demands on it but with this change, we will be requiring greater yield in power
