@@ -92,3 +92,9 @@ I have decided to go corded due to time constraints caused by issues with faulty
 
 ### Navigation 
 Lidar Slam maps could be used to build map of the area 
+
+I could have taken a different path instead of trying to build my own complex computervision navigation system which was designed to run with a camera I could of used Robot OS as the primary middlewear which would allow for me to use premade nodes that have been designed and already worked out.
+One of the methods they use in ROS for navigation is a process called SLAM which stands for Simultaneous Localization and Mapping this would be used to build a digital map of the environment.
+Its made up of 2 main components Mapping which is the digital map of the environment I mentioned before and 
+localization determining the robots position on said map.
+It also uses path planning to for deciding where to move this obviously being quite a desirable way of doing the movement because you wouldn't have aimless and inconsistent navigation from the robot it would know where its going at all times.
