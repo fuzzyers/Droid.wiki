@@ -8,5 +8,7 @@ Not only do I want it to look like the lovable co-pilots of X-wings I want it to
 
 - Facial Recognition
 - Following (Pet Mode)
+- Gripper
+- Pathfinding
 
 ![IMG_20240611_202216](https://github.com/fuzzyers/Droid/assets/104363831/1005ec27-b078-46dc-948c-37a83ca383cb)
